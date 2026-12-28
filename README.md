@@ -6,11 +6,11 @@
 | 動画 | フォルダー |
 |---|---|
 | 「探したい」と思ったら、最初に見分けること | [001-kinds-of-search](001-kinds-of-search/) |
-| 何か所も回る順番は、どう決めるか | [002-visiting-order](002-visiting-order/) |
+| 「ダイクストラ法で最短です」は、合ってる？ 何か所も回る順番の決め方 | [002-visiting-order](002-visiting-order/) |
 | 道を探す前に、場所をどう表すか | [003-map-for-paths](003-map-for-paths/) |
 | 幅優先・ダイクストラ・A\*、どれを選ぶか | [004-bfs-dijkstra-astar](004-bfs-dijkstra-astar/) |
-| A\* なのに、最短にならないのはなぜか | [005-astar-not-shortest](005-astar-not-shortest/) |
-| A\* が遅いとき、何を疑い、何を変えるか | [006-astar-slow](006-astar-slow/) |
+| 「A\* なので最短です」を、信じる前に見る所 | [005-astar-not-shortest](005-astar-not-shortest/) |
+| 「A\* は遅いので JPS に替えましょう」の前に、測ること | [006-astar-slow](006-astar-slow/) |
 | 太さと曲がりのある道を、3D で通すには | [007-route-in-3d](007-route-in-3d/) |
 
 ## 動かし方
