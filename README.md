@@ -12,6 +12,10 @@
 | 「A\* なので最短です」を、信じる前に見る所 | [005-astar-not-shortest](005-astar-not-shortest/) |
 | 「A\* は遅いので JPS に替えましょう」の前に、測ること | [006-astar-slow](006-astar-slow/) |
 | 太さと曲がりのある道を、3D で通すには | [007-route-in-3d](007-route-in-3d/) |
+| List・Dictionary・並べた配列、どれで探すか | [008-list-dictionary-array](008-list-dictionary-array/) |
+| 検索欄を付けるとき: 部分一致・全文検索・意味の検索 | [009-search-box](009-search-box/) |
+| 近くのものを探す: 格子か、木か、総当たりか | [010-find-nearby](010-find-nearby/) |
+| 四分木・八分木・k-d 木・BVH・R 木は、何が違うのか | [011-spatial-trees](011-spatial-trees/) |
 
 ## 動かし方
 
